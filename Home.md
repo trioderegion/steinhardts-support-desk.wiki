@@ -1,4 +1,4 @@
-Welcome to Steinhardt's Tips and Tricks!
+Welcome to Steinhardt's Wiki!
 
 **Under Construction!**
 
